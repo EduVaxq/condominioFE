@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Tailwind v4: rutas RELATIVAS a este archivo */
+@source "./**/*.{js,ts,jsx,tsx}";
+@source "./components/**/*.{js,ts,jsx,tsx}";
+@source "./layouts/**/*.{js,ts,jsx,tsx}";
+@source "./pages/**/*.{js,ts,jsx,tsx}";
+@theme {
+  --color-olive: #889C54;
+  --color-pastel: #A6C894;
+  --color-peach: #F4AD9A;
+  --color-mustard: #F8C053;
+  --color-coral: #E76C78;
+  --color-bg-light: #F0F4ED;
+}
+
+@layer base {
+  :root {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f3f4f6;
+    color: #111827;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+  * {
+  @apply transition-colors duration-200;
+  }
+}
